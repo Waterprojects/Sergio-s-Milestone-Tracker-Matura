@@ -221,16 +221,16 @@
       "id": 68,
       "label": "Phase 4 Data Analysis (September - October)",
       "parentId": null,
-      "done": false,
-      "doneDate": null,
+      "done": true,
+      "doneDate": "2026-12-05",
       "collapsed": false
     },
     {
       "id": 69,
-      "label": "Data Juxtaposition",
+      "label": "Data Juxtaposition(chapter 4)",
       "parentId": 68,
-      "done": false,
-      "doneDate": null,
+      "done": true,
+      "doneDate": "2026-11-28",
       "collapsed": false
     },
     {
@@ -335,6 +335,46 @@
       "parentId": 87,
       "done": true,
       "doneDate": "2026-11-21",
+      "collapsed": false
+    },
+    {
+      "id": 92,
+      "label": "calculation and graphics",
+      "parentId": 69,
+      "done": true,
+      "doneDate": "2026-11-24",
+      "collapsed": false
+    },
+    {
+      "id": 93,
+      "label": "conclude from data. findings",
+      "parentId": 69,
+      "done": true,
+      "doneDate": "2026-11-28",
+      "collapsed": false
+    },
+    {
+      "id": 94,
+      "label": "Discussion",
+      "parentId": 68,
+      "done": true,
+      "doneDate": "2026-12-05",
+      "collapsed": false
+    },
+    {
+      "id": 95,
+      "label": "Research",
+      "parentId": 94,
+      "done": true,
+      "doneDate": "2026-11-30",
+      "collapsed": false
+    },
+    {
+      "id": 96,
+      "label": "Write chapter 5",
+      "parentId": 94,
+      "done": true,
+      "doneDate": "2026-12-05",
       "collapsed": false
     }
   ],
