@@ -264,6 +264,22 @@
       "done": true,
       "doneDate": "2026-10-16",
       "collapsed": false
+    },
+    {
+      "id": 78,
+      "label": "AI Transcription",
+      "parentId": 72,
+      "done": true,
+      "doneDate": "2026-10-09",
+      "collapsed": false
+    },
+    {
+      "id": 80,
+      "label": "Refinement",
+      "parentId": 72,
+      "done": true,
+      "doneDate": "2026-10-16",
+      "collapsed": false
     }
   ],
   "notesPanelCollapsed": true,
