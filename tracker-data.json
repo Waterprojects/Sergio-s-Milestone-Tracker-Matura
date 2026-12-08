@@ -7,7 +7,7 @@
       "parentId": null,
       "done": true,
       "doneDate": "2026-06-21",
-      "collapsed": true
+      "collapsed": false
     },
     {
       "id": 29,
@@ -111,7 +111,7 @@
       "parentId": 29,
       "done": true,
       "doneDate": "2026-08-28",
-      "collapsed": true
+      "collapsed": false
     },
     {
       "id": 54,
@@ -175,7 +175,7 @@
       "parentId": null,
       "done": false,
       "doneDate": null,
-      "collapsed": true
+      "collapsed": false
     },
     {
       "id": 63,
@@ -247,6 +247,22 @@
       "parentId": null,
       "done": false,
       "doneDate": null,
+      "collapsed": false
+    },
+    {
+      "id": 72,
+      "label": "Transcription Interviews",
+      "parentId": 63,
+      "done": true,
+      "doneDate": "2026-10-25",
+      "collapsed": false
+    },
+    {
+      "id": 73,
+      "label": "Transcription Reels",
+      "parentId": 63,
+      "done": true,
+      "doneDate": "2026-10-16",
       "collapsed": false
     }
   ],
