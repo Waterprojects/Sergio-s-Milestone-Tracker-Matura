@@ -237,16 +237,16 @@
       "id": 70,
       "label": "Phase 5 Conclusion and Refinement (October)",
       "parentId": null,
-      "done": false,
-      "doneDate": null,
+      "done": true,
+      "doneDate": "2026-12-06",
       "collapsed": false
     },
     {
       "id": 71,
       "label": "Phase 6 Final Polish (November - December)",
       "parentId": null,
-      "done": false,
-      "doneDate": null,
+      "done": true,
+      "doneDate": "2026-12-07",
       "collapsed": false
     },
     {
@@ -375,6 +375,30 @@
       "parentId": 94,
       "done": true,
       "doneDate": "2026-12-05",
+      "collapsed": false
+    },
+    {
+      "id": 97,
+      "label": "Write conclusion",
+      "parentId": 70,
+      "done": true,
+      "doneDate": "2026-12-06",
+      "collapsed": false
+    },
+    {
+      "id": 98,
+      "label": "Check for mistakes",
+      "parentId": 71,
+      "done": true,
+      "doneDate": "2026-12-07",
+      "collapsed": false
+    },
+    {
+      "id": 99,
+      "label": "Write Preface, AI Declaration, Redlichkeitserklärung",
+      "parentId": 71,
+      "done": true,
+      "doneDate": "2026-12-07",
       "collapsed": false
     }
   ],
