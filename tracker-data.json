@@ -197,24 +197,24 @@
       "id": 65,
       "label": "Full Coding",
       "parentId": 62,
-      "done": false,
-      "doneDate": null,
+      "done": true,
+      "doneDate": "2026-11-17",
       "collapsed": false
     },
     {
       "id": 66,
       "label": "Coding of Interviews",
       "parentId": 65,
-      "done": false,
-      "doneDate": null,
+      "done": true,
+      "doneDate": "2026-11-17",
       "collapsed": false
     },
     {
       "id": 67,
       "label": "Coding of Media",
       "parentId": 65,
-      "done": false,
-      "doneDate": null,
+      "done": true,
+      "doneDate": "2026-11-03",
       "collapsed": false
     },
     {
@@ -286,7 +286,31 @@
       "label": "Introduce Mayring and explain",
       "parentId": 64,
       "done": true,
+      "doneDate": "2026-10-24",
+      "collapsed": false
+    },
+    {
+      "id": 83,
+      "label": "Describe your approach",
+      "parentId": 64,
+      "done": true,
       "doneDate": "2026-10-26",
+      "collapsed": false
+    },
+    {
+      "id": 85,
+      "label": "First run",
+      "parentId": 66,
+      "done": true,
+      "doneDate": "2026-11-06",
+      "collapsed": false
+    },
+    {
+      "id": 86,
+      "label": "Feedback loop",
+      "parentId": 66,
+      "done": true,
+      "doneDate": "2026-11-17",
       "collapsed": false
     }
   ],
