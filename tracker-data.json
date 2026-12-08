@@ -223,7 +223,7 @@
       "parentId": null,
       "done": false,
       "doneDate": null,
-      "collapsed": true
+      "collapsed": false
     },
     {
       "id": 69,
@@ -311,6 +311,30 @@
       "parentId": 66,
       "done": true,
       "doneDate": "2026-11-17",
+      "collapsed": false
+    },
+    {
+      "id": 87,
+      "label": "finish chapter 3",
+      "parentId": 65,
+      "done": true,
+      "doneDate": "2026-11-21",
+      "collapsed": false
+    },
+    {
+      "id": 88,
+      "label": "write procedure",
+      "parentId": 87,
+      "done": true,
+      "doneDate": "2026-11-19",
+      "collapsed": false
+    },
+    {
+      "id": 89,
+      "label": "limitations",
+      "parentId": 87,
+      "done": true,
+      "doneDate": "2026-11-21",
       "collapsed": false
     }
   ],
