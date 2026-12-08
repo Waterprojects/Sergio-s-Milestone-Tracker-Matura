@@ -253,8 +253,8 @@
       "id": 72,
       "label": "Transcription Interviews",
       "parentId": 63,
-      "done": true,
-      "doneDate": "2026-10-25",
+      "done": false,
+      "doneDate": null,
       "collapsed": false
     },
     {
@@ -279,6 +279,14 @@
       "parentId": 72,
       "done": true,
       "doneDate": "2026-10-16",
+      "collapsed": false
+    },
+    {
+      "id": 81,
+      "label": "Introduce Mayring and explain",
+      "parentId": 64,
+      "done": true,
+      "doneDate": "2026-10-26",
       "collapsed": false
     }
   ],
